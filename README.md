@@ -56,6 +56,7 @@ Standalone agents you run rather than frameworks you build with.
 
 - [LangSmith](https://www.langchain.com/langsmith) - Framework-agnostic tracing, evaluation, and debugging platform.
 - [AutoGen Tracing](https://microsoft.github.io/autogen/) - Built-in tracing tools for AutoGen/Agent Framework pipelines.
+- [NeoMundi Integrations](https://github.com/neomundi-io/neomundi-integrations) - Provides connectors and examples for measuring outputs from AI agent frameworks and workflows, with records that support later review.
 
 ## Protocols
 
